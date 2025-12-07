@@ -1,0 +1,23 @@
+{
+  "appTitle": "ارتقِ بالذكاء الاصطناعي",
+  "homeGreeting": "ماذا تريد أن تحل اليوم؟",
+  "searchPlaceholder": "ابحث عن أدوات، أوامر...",
+  "categoryStudent": "طلاب",
+  "categoryBusiness": "أعمال",
+  "categoryDeveloper": "مطورين",
+  "categoryCreative": "مبدعين",
+  "categoryAutomation": "أتمتة",
+  "btnTryNow": "جرب الآن",
+  "btnCopyPrompt": "نسخ الأمر",
+  "sectionQuickStart": "بداية سريعة",
+  "sectionFeaturedTool": "أداة مميزة",
+  "sectionTrending": "أوامر شائعة",
+  "navHome": "الرئيسية",
+  "navCategories": "الفئات",
+  "navSettings": "الإعدادات",
+  "settingsLanguage": "اللغة",
+  "settingsTheme": "الوضع الليلي",
+  "settingsAbout": "حول التطبيق",
+  "labelPricing": "التسعير",
+  "btnVisitWebsite": "زيارة الموقع"
+}

@@ -1,0 +1,200 @@
+[
+    {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "description": {
+            "en": "A versatile AI conversational agent by OpenAI, capable of text generation, reasoning, and coding.",
+            "ar": "وكيل محادثة ذكي متعدد الاستخدامات من OpenAI، قادر على توليد النصوص والاستدلال والبرمجة."
+        },
+        "category": [
+            "Text",
+            "Coding",
+            "General"
+        ],
+        "pricing": "Freemium",
+        "website_url": "https://chat.openai.com",
+        "icon_asset": "assets/images/chatgpt.png"
+    },
+    {
+        "id": "gemini",
+        "name": "Gemini",
+        "description": {
+            "en": "Google's multimodal AI, excellent for processing text, images, and integrating with Google Workspace.",
+            "ar": "الذكاء الاصطناعي متعدد الوسائط من Google، ممتاز لمعالجة النصوص والصور والتكامل مع Google Workspace."
+        },
+        "category": [
+            "Multimodal",
+            "Vision",
+            "Text"
+        ],
+        "pricing": "Freemium",
+        "website_url": "https://gemini.google.com",
+        "icon_asset": "assets/images/gemini.png"
+    },
+    {
+        "id": "claude",
+        "name": "Claude",
+        "description": {
+            "en": "Anthropic's AI, known for nuanced writing, large context windows, and safe responses.",
+            "ar": "ذكاء اصطناعي من Anthropic، معروف بالكتابة الدقيقة والنوافذ السياقية الكبيرة والردود الآمنة."
+        },
+        "category": [
+            "Text",
+            "Coding",
+            "Writing"
+        ],
+        "pricing": "Freemium",
+        "website_url": "https://claude.ai",
+        "icon_asset": "assets/images/claude.png"
+    },
+    {
+        "id": "deepseek",
+        "name": "DeepSeek",
+        "description": {
+            "en": "Advanced open-source LLMs specializing in reasoning and coding, offering cost-effective high performance.",
+            "ar": "نماذج لغوية متقدمة مفتوحة المصدر متخصصة في الاستدلال والبرمجة، تقدم أداءً عالياً بتكلفة منخفضة."
+        },
+        "category": [
+            "Coding",
+            "Reasoning",
+            "General"
+        ],
+        "pricing": "Freemium / Token-based",
+        "website_url": "https://deepseek.com",
+        "icon_asset": "assets/images/deepseek.png"
+    },
+    {
+        "id": "perplexity",
+        "name": "Perplexity",
+        "description": {
+            "en": "A real-time AI search engine that provides cited answers and research.",
+            "ar": "محرك بحث ذكي فوري يوفر إجابات موثقة وأبحاثًا."
+        },
+        "category": [
+            "Research",
+            "Search"
+        ],
+        "pricing": "Freemium",
+        "website_url": "https://perplexity.ai",
+        "icon_asset": "assets/images/perplexity.png"
+    },
+    {
+        "id": "github_copilot",
+        "name": "GitHub Copilot",
+        "description": {
+            "en": "Your AI pair programmer. Code faster with whole-line and full-function code completions.",
+            "ar": "مبرمجك المساعد بالذكاء الاصطناعي. برمج بشكل أسرع مع إكمال الأسطر والدوال الكاملة."
+        },
+        "category": [
+            "Coding",
+            "Productivity"
+        ],
+        "pricing": "Paid",
+        "website_url": "https://github.com/features/copilot",
+        "icon_asset": "assets/images/copilot.png"
+    },
+    {
+        "id": "cursor",
+        "name": "Cursor",
+        "description": {
+            "en": "The AI-first code editor designed for pair-programming with AI to build software faster.",
+            "ar": "محرر الأكواد الأول للذكاء الاصطناعي، مصمم للبرمجة الثنائية مع الذكاء الاصطناعي."
+        },
+        "category": [
+            "Coding",
+            "Productivity"
+        ],
+        "pricing": "Freemium",
+        "website_url": "https://cursor.sh",
+        "icon_asset": "assets/images/cursor.png"
+    },
+    {
+        "id": "n8n",
+        "name": "n8n",
+        "description": {
+            "en": "A workflow automation tool that lets you connect apps and AI agents together.",
+            "ar": "أداة أتمتة سير العمل تتيح لك ربط التطبيقات ووكلاء الذكاء الاصطناعي معًا."
+        },
+        "category": [
+            "Automation"
+        ],
+        "pricing": "Freemium (Self-hosted) / Paid",
+        "website_url": "https://n8n.io",
+        "icon_asset": "assets/images/n8n.png"
+    },
+    {
+        "id": "notion_ai",
+        "name": "Notion AI",
+        "description": {
+            "en": "Integrated AI within Notion for summarizing, editing, and generating notes.",
+            "ar": "ذكاء اصطناعي مدمج داخل Notion لتلخيص وتحرير وتوليد الملاحظات."
+        },
+        "category": [
+            "Productivity",
+            "Writing"
+        ],
+        "pricing": "Paid",
+        "website_url": "https://www.notion.so/product/ai",
+        "icon_asset": "assets/images/notion.png"
+    },
+    {
+        "id": "midjourney",
+        "name": "Midjourney",
+        "description": {
+            "en": "A leading AI image generator known for artistic and photorealistic results.",
+            "ar": "مولد صور ذكي رائد معروف بالنتائج الفنية والواقعية."
+        },
+        "category": [
+            "Image",
+            "Art"
+        ],
+        "pricing": "Paid",
+        "website_url": "https://www.midjourney.com",
+        "icon_asset": "assets/images/midjourney.png"
+    },
+    {
+        "id": "runway",
+        "name": "Runway",
+        "description": {
+            "en": "Advanced video editing and generation tools enabling text-to-video creation.",
+            "ar": "أدوات متقدمة لتحرير وتوليد الفيديو تتيح إنشاء الفيديو من النصوص."
+        },
+        "category": [
+            "Video",
+            "Creative"
+        ],
+        "pricing": "Freemium",
+        "website_url": "https://runwayml.com",
+        "icon_asset": "assets/images/runway.png"
+    },
+    {
+        "id": "jasper",
+        "name": "Jasper",
+        "description": {
+            "en": "AI copilot for enterprise marketing teams, generating on-brand content.",
+            "ar": "مساعد ذكي لفرق التسويق، يولد محتوى متوافق مع العلامة التجارية."
+        },
+        "category": [
+            "Marketing",
+            "Writing"
+        ],
+        "pricing": "Paid",
+        "website_url": "https://www.jasper.ai",
+        "icon_asset": "assets/images/jasper.png"
+    },
+    {
+        "id": "otter",
+        "name": "Otter.ai",
+        "description": {
+            "en": "AI meeting assistant that records audio, writes notes, and captures slides.",
+            "ar": "مساعد اجتماعات ذكي يسجل الصوت ويكتب الملاحظات ويلتقط الشرائح."
+        },
+        "category": [
+            "Productivity",
+            "Meeting"
+        ],
+        "pricing": "Freemium",
+        "website_url": "https://otter.ai",
+        "icon_asset": "assets/images/otter.png"
+    }
+]

@@ -1,0 +1,118 @@
+[
+    {
+        "id": "uc_01",
+        "title": {
+            "en": "Summarize Academic Papers",
+            "ar": "تلخيص الأوراق الأكاديمية"
+        },
+        "target_audience": "student",
+        "tool_id": "gemini",
+        "problem_statement": {
+            "en": "Long, complex PDF research papers are hard to digest quickly.",
+            "ar": "الأوراق البحثية الطويلة والمعقدة بصيغة PDF يصعب استيعابها بسرعة."
+        },
+        "solution_steps": {
+            "en": [
+                "Upload PDF",
+                "Paste Prompt",
+                "Read Bullet Points"
+            ],
+            "ar": [
+                "رفع ملف PDF",
+                "لصق الأمر",
+                "قراءة النقاط الرئيسية"
+            ]
+        },
+        "prompt_text": {
+            "en": "Summarize this paper into 5 key findings. Explain the methodology used and the final conclusion in simple terms for a generic audience.",
+            "ar": "لخص هذه الورقة في 5 نتائج رئيسية. اشرح المنهجية المستخدمة والاستنتاج النهائي بعبارات بسيطة لجمهور عام."
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "uc_02",
+        "title": {
+            "en": "Create a Study Plan",
+            "ar": "إنشاء خطة دراسية"
+        },
+        "target_audience": "student",
+        "tool_id": "chatgpt",
+        "problem_statement": {
+            "en": "Overwhelmed by syllabus before finals.",
+            "ar": "الشعور بالإرهاق من المنهج قبل الامتحانات النهائية."
+        },
+        "solution_steps": {
+            "en": [
+                "Input topics & dates",
+                "Get calendar"
+            ],
+            "ar": [
+                "إدخال المواضيع والتواريخ",
+                "الحصول على التقويم"
+            ]
+        },
+        "prompt_text": {
+            "en": "I have 2 weeks to study for a Calculus exam covering Limits, Derivatives, and Integrals. Create a daily study schedule for me, including break days and review sessions.",
+            "ar": "لدي أسبوعان للدراسة لاختبار التفاضل والتكامل الذي يغطي النهايات والمشتقات والتكاملات. قم بإنشاء جدول دراسة يومي لي، بما في ذلك أيام الراحة وجلسات المراجعة."
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "uc_05",
+        "title": {
+            "en": "Write a Professional Cold Email",
+            "ar": "كتابة بريد إلكتروني احترافي بارد"
+        },
+        "target_audience": "business",
+        "tool_id": "chatgpt",
+        "problem_statement": {
+            "en": "Need to reach out to a potential client without sounding spammy.",
+            "ar": "الحاجة للتواصل مع عميل محتمل دون أن يبدو الأمر مزعجًا."
+        },
+        "solution_steps": {
+            "en": [
+                "Define offer",
+                "Generate email",
+                "Send"
+            ],
+            "ar": [
+                "تحديد العرض",
+                "توليد البريد الإلكتروني",
+                "إرسال"
+            ]
+        },
+        "prompt_text": {
+            "en": "Write a short, professional cold email to a marketing manager offering web design services. Focus on how a faster site increases conversion. Keep it under 150 words.",
+            "ar": "اكتب بريدًا إلكترونيًا باردًا قصيرًا واحترافيًا لمدير تسويق يعرض خدمات تصميم المواقع. ركز على كيف يزيد الموقع الأسرع من معدل التحويل. اجعل النص أقل من 150 كلمة."
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "uc_09",
+        "title": {
+            "en": "Explain Code Snippet",
+            "ar": "شرح مقطع برمجي"
+        },
+        "target_audience": "developer",
+        "tool_id": "chatgpt",
+        "problem_statement": {
+            "en": "Inherited legacy code that isn't commented.",
+            "ar": "استلام كود قديم غير معلق عليه."
+        },
+        "solution_steps": {
+            "en": [
+                "Highlight code",
+                "Ask 'Explain this'"
+            ],
+            "ar": [
+                "تحديد الكود",
+                "طلب الشرح"
+            ]
+        },
+        "prompt_text": {
+            "en": "Explain what this Python function does line-by-line. Identify any potential edge cases it might miss.",
+            "ar": "اشرح ما تفعله وظيفة Python هذه سطرًا بسطر. حدد أي حالات حافة محتملة قد تفوتها."
+        },
+        "is_automation_workflow": false
+    }
+]

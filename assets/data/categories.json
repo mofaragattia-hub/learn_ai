@@ -1,0 +1,62 @@
+[
+    {
+        "id": "cat_student",
+        "name": {
+            "en": "Students",
+            "ar": "الطلاب"
+        },
+        "icon_name": "academic_cap",
+        "description": {
+            "en": "Study smarter, summarize, and learn faster.",
+            "ar": "ادرس بذكاء، لخص، وتعلم بشكل أسرع."
+        }
+    },
+    {
+        "id": "cat_business",
+        "name": {
+            "en": "Business",
+            "ar": "الأعمال"
+        },
+        "icon_name": "briefcase",
+        "description": {
+            "en": "Emails, marketing, and strategy.",
+            "ar": "رسائل البريد الإلكتروني، التسويق، والاستراتيجية."
+        }
+    },
+    {
+        "id": "cat_developer",
+        "name": {
+            "en": "Developers",
+            "ar": "المطورين"
+        },
+        "icon_name": "code_bracket",
+        "description": {
+            "en": "Debug, refactor, and write code.",
+            "ar": "تصحيح الأخطاء، إعادة الهيكلة، وكتابة الكود."
+        }
+    },
+    {
+        "id": "cat_creative",
+        "name": {
+            "en": "Creatives",
+            "ar": "المبدعين"
+        },
+        "icon_name": "light_bulb",
+        "description": {
+            "en": "Content ideas, captions, and art.",
+            "ar": "أفكار محتوى، تعليقات، وفن."
+        }
+    },
+    {
+        "id": "cat_automation",
+        "name": {
+            "en": "Automation",
+            "ar": "الأتمتة"
+        },
+        "icon_name": "cog",
+        "description": {
+            "en": "Connect apps and save time.",
+            "ar": "ربط التطبيقات وتوفير الوقت."
+        }
+    }
+]

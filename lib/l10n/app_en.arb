@@ -1,0 +1,23 @@
+{
+  "appTitle": "LevelUp AI",
+  "homeGreeting": "What do you want to solve today?",
+  "searchPlaceholder": "Search prompts, tools...",
+  "categoryStudent": "Students",
+  "categoryBusiness": "Business",
+  "categoryDeveloper": "Developers",
+  "categoryCreative": "Creatives",
+  "categoryAutomation": "Automation",
+  "btnTryNow": "Try Now",
+  "btnCopyPrompt": "Copy Prompt",
+  "sectionQuickStart": "Quick Start",
+  "sectionFeaturedTool": "Featured Tool",
+  "sectionTrending": "Trending Prompts",
+  "navHome": "Home",
+  "navCategories": "Categories",
+  "navSettings": "Settings",
+  "settingsLanguage": "Language",
+  "settingsTheme": "Dark Mode",
+  "settingsAbout": "About",
+  "labelPricing": "Pricing",
+  "btnVisitWebsite": "Visit Website"
+}
