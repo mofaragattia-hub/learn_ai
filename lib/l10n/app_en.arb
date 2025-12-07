@@ -19,5 +19,9 @@
   "settingsTheme": "Dark Mode",
   "settingsAbout": "About",
   "labelPricing": "Pricing",
-  "btnVisitWebsite": "Visit Website"
+  "btnVisitWebsite": "Visit Website",
+  "theProblem": "The Problem",
+  "howToSolveIt": "How to Solve It",
+  "labelPrompt": "Prompt",
+  "msgCopiedToClipboard": "Copied to clipboard!"
 }

@@ -223,6 +223,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Visit Website'**
   String get btnVisitWebsite;
+
+  /// No description provided for @theProblem.
+  ///
+  /// In en, this message translates to:
+  /// **'The Problem'**
+  String get theProblem;
+
+  /// No description provided for @howToSolveIt.
+  ///
+  /// In en, this message translates to:
+  /// **'How to Solve It'**
+  String get howToSolveIt;
+
+  /// No description provided for @labelPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Prompt'**
+  String get labelPrompt;
+
+  /// No description provided for @msgCopiedToClipboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Copied to clipboard!'**
+  String get msgCopiedToClipboard;
 }
 
 class _AppLocalizationsDelegate

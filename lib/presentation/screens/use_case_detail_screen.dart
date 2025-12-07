@@ -53,7 +53,7 @@ class UseCaseDetailScreen extends ConsumerWidget {
 
                 // Problem
                 Text(
-                  "The Problem",
+                  l10n.theProblem,
                   style: Theme.of(context).textTheme.titleMedium?.copyWith(
                         fontWeight: FontWeight.bold,
                         color: Theme.of(context).colorScheme.primary,
@@ -69,7 +69,7 @@ class UseCaseDetailScreen extends ConsumerWidget {
 
                 // Solution Steps
                 Text(
-                  "How to Solve It",
+                  l10n.howToSolveIt,
                   style: Theme.of(context).textTheme.titleMedium?.copyWith(
                         fontWeight: FontWeight.bold,
                         color: Theme.of(context).colorScheme.primary,
@@ -133,9 +133,9 @@ class UseCaseDetailScreen extends ConsumerWidget {
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
-                          const Text(
-                            "Prompt",
-                            style: TextStyle(fontWeight: FontWeight.bold),
+                          Text(
+                            l10n.labelPrompt,
+                            style: const TextStyle(fontWeight: FontWeight.bold),
                           ),
                           IconButton(
                             icon: const Icon(Icons.copy, size: 20),
@@ -144,8 +144,8 @@ class UseCaseDetailScreen extends ConsumerWidget {
                                 ClipboardData(text: uc.promptText.get(locale)),
                               );
                               ScaffoldMessenger.of(context).showSnackBar(
-                                const SnackBar(
-                                  content: Text('Copied to clipboard!'),
+                                SnackBar(
+                                  content: Text(l10n.msgCopiedToClipboard),
                                 ),
                               );
                             },
@@ -176,7 +176,7 @@ class UseCaseDetailScreen extends ConsumerWidget {
                         ClipboardData(text: uc.promptText.get(locale)),
                       );
                       ScaffoldMessenger.of(context).showSnackBar(
-                        const SnackBar(content: Text('Copied to clipboard!')),
+                        SnackBar(content: Text(l10n.msgCopiedToClipboard)),
                       );
                     },
                   ),

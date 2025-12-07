@@ -70,4 +70,16 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get btnVisitWebsite => 'Visit Website';
+
+  @override
+  String get theProblem => 'The Problem';
+
+  @override
+  String get howToSolveIt => 'How to Solve It';
+
+  @override
+  String get labelPrompt => 'Prompt';
+
+  @override
+  String get msgCopiedToClipboard => 'Copied to clipboard!';
 }

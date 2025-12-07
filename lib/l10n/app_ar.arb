@@ -19,5 +19,9 @@
   "settingsTheme": "الوضع الليلي",
   "settingsAbout": "حول التطبيق",
   "labelPricing": "التسعير",
-  "btnVisitWebsite": "زيارة الموقع"
+  "btnVisitWebsite": "زيارة الموقع",
+  "theProblem": "المشكلة",
+  "howToSolveIt": "كيفية الحل",
+  "labelPrompt": "الأمر",
+  "msgCopiedToClipboard": "تم النسخ!"
 }

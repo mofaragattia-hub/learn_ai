@@ -70,4 +70,16 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get btnVisitWebsite => 'زيارة الموقع';
+
+  @override
+  String get theProblem => 'المشكلة';
+
+  @override
+  String get howToSolveIt => 'كيفية الحل';
+
+  @override
+  String get labelPrompt => 'الأمر';
+
+  @override
+  String get msgCopiedToClipboard => 'تم النسخ!';
 }
