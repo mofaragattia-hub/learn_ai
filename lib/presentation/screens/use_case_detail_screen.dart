@@ -43,8 +43,8 @@ class UseCaseDetailScreen extends ConsumerWidget {
                 Text(
                   uc.title.get(locale),
                   style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                    fontWeight: FontWeight.bold,
-                  ),
+                        fontWeight: FontWeight.bold,
+                      ),
                 ),
                 const SizedBox(height: 10),
                 Chip(label: Text('Tool: ${uc.toolId}')),
@@ -55,9 +55,9 @@ class UseCaseDetailScreen extends ConsumerWidget {
                 Text(
                   "The Problem",
                   style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                    fontWeight: FontWeight.bold,
-                    color: Theme.of(context).colorScheme.primary,
-                  ),
+                        fontWeight: FontWeight.bold,
+                        color: Theme.of(context).colorScheme.primary,
+                      ),
                 ),
                 const SizedBox(height: 8),
                 Text(
@@ -71,16 +71,12 @@ class UseCaseDetailScreen extends ConsumerWidget {
                 Text(
                   "How to Solve It",
                   style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                    fontWeight: FontWeight.bold,
-                    color: Theme.of(context).colorScheme.primary,
-                  ),
+                        fontWeight: FontWeight.bold,
+                        color: Theme.of(context).colorScheme.primary,
+                      ),
                 ),
                 const SizedBox(height: 10),
-                ...uc
-                    .getSteps(locale)
-                    .asMap()
-                    .entries
-                    .map(
+                ...uc.getSteps(locale).asMap().entries.map(
                       (entry) => Padding(
                         padding: const EdgeInsets.only(bottom: 12.0),
                         child: Row(
@@ -127,7 +123,7 @@ class UseCaseDetailScreen extends ConsumerWidget {
                   decoration: BoxDecoration(
                     color: Theme.of(
                       context,
-                    ).colorScheme.surfaceVariant.withOpacity(0.3),
+                    ).colorScheme.surfaceContainerHighest.withOpacity(0.3),
                     borderRadius: BorderRadius.circular(16),
                     border: Border.all(color: Theme.of(context).dividerColor),
                   ),

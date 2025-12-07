@@ -53,7 +53,7 @@ class HomeScreen extends ConsumerWidget {
                 filled: true,
                 fillColor: Theme.of(
                   context,
-                ).colorScheme.surfaceVariant.withOpacity(0.3),
+                ).colorScheme.surfaceContainerHighest.withOpacity(0.3),
               ),
             ),
             const SizedBox(height: 30),
@@ -141,54 +141,114 @@ class HomeScreen extends ConsumerWidget {
               error: (err, stack) => Text('Error: $err'),
               data: (tools) {
                 if (tools.isEmpty) return const SizedBox.shrink();
-                // Just pick the first one for featured
+
+                // 1. Featured Section
                 final featured = tools.first;
-                return CustomCard(
-                  color: Theme.of(
-                    context,
-                  ).colorScheme.primaryContainer.withOpacity(0.3),
-                  onTap: () => context.goNamed(
-                    'tool',
-                    pathParameters: {'id': featured.id},
-                  ),
-                  child: Row(
-                    children: [
-                      Container(
-                        width: 60,
-                        height: 60,
-                        decoration: BoxDecoration(
-                          color: Colors.white,
-                          borderRadius: BorderRadius.circular(12),
-                        ),
-                        child: const Icon(
-                          Icons.bolt,
-                          size: 40,
-                          color: Colors.orange,
-                        ), // Placeholder for image asset
+
+                // 2. Remaining Tools (Trending/Explore)
+                final remainingTools = tools.skip(1).toList();
+
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    CustomCard(
+                      color: Theme.of(
+                        context,
+                      ).colorScheme.primaryContainer.withOpacity(0.3),
+                      onTap: () => context.goNamed(
+                        'tool',
+                        pathParameters: {'id': featured.id},
                       ),
-                      const SizedBox(width: 16),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              featured.name,
-                              style: const TextStyle(
-                                fontWeight: FontWeight.bold,
-                                fontSize: 18,
+                      child: Row(
+                        children: [
+                          Container(
+                            width: 60,
+                            height: 60,
+                            decoration: BoxDecoration(
+                              color: Colors.white,
+                              borderRadius: BorderRadius.circular(12),
+                            ),
+                            child: Padding(
+                              padding: const EdgeInsets.all(8.0),
+                              child: Image.asset(
+                                featured.iconAsset,
+                                fit: BoxFit.contain,
+                                errorBuilder: (c, o, s) => const Icon(
+                                    Icons.bolt,
+                                    color: Colors.orange),
                               ),
                             ),
-                            Text(
-                              featured.description.get(locale),
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
-                              style: Theme.of(context).textTheme.bodySmall,
+                          ),
+                          const SizedBox(width: 16),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  featured.name,
+                                  style: const TextStyle(
+                                    fontWeight: FontWeight.bold,
+                                    fontSize: 18,
+                                  ),
+                                ),
+                                Text(
+                                  featured.description.get(locale),
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: Theme.of(context).textTheme.bodySmall,
+                                ),
+                              ],
                             ),
-                          ],
-                        ),
+                          ),
+                        ],
                       ),
-                    ],
-                  ),
+                    ),
+                    const SizedBox(height: 30),
+                    Text(
+                      l10n.sectionTrending,
+                      style: Theme.of(context).textTheme.titleLarge,
+                    ),
+                    const SizedBox(height: 10),
+                    ...remainingTools.map((tool) => Padding(
+                          padding: const EdgeInsets.only(bottom: 12.0),
+                          child: CustomCard(
+                            onTap: () => context.goNamed(
+                              'tool',
+                              pathParameters: {'id': tool.id},
+                            ),
+                            child: ListTile(
+                              contentPadding: EdgeInsets.zero,
+                              leading: Container(
+                                width: 48,
+                                height: 48,
+                                decoration: BoxDecoration(
+                                  color: Colors.grey.withOpacity(0.1),
+                                  borderRadius: BorderRadius.circular(10),
+                                ),
+                                child: Padding(
+                                  padding: const EdgeInsets.all(8.0),
+                                  child: Image.asset(
+                                    tool.iconAsset,
+                                    fit: BoxFit.contain,
+                                    errorBuilder: (c, o, s) => const Icon(
+                                        Icons.star,
+                                        color: Colors.purple),
+                                  ),
+                                ),
+                              ),
+                              title: Text(tool.name,
+                                  style: const TextStyle(
+                                      fontWeight: FontWeight.bold)),
+                              subtitle: Text(
+                                tool.description.get(locale),
+                                maxLines: 2,
+                                overflow: TextOverflow.ellipsis,
+                              ),
+                              trailing: const Icon(Icons.chevron_right),
+                            ),
+                          ),
+                        )),
+                  ],
                 );
               },
             ),

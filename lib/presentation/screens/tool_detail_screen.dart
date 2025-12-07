@@ -63,10 +63,14 @@ class ToolDetailScreen extends ConsumerWidget {
                       ),
                       // In a real app, use Image.asset(tool.iconAsset)
                       // For now, using a placeholder icon if asset validation fails
-                      child: const Icon(
-                        Icons.bolt,
-                        size: 60,
-                        color: Colors.orange,
+                      child: Padding(
+                        padding: const EdgeInsets.all(16.0),
+                        child: Image.asset(
+                          tool.iconAsset,
+                          fit: BoxFit.contain,
+                          errorBuilder: (c, o, s) => const Icon(Icons.bolt,
+                              color: Colors.orange, size: 60),
+                        ),
                       ),
                     ),
                   ),
@@ -123,8 +127,9 @@ class ToolDetailScreen extends ConsumerWidget {
                     children: tool.category.map((cat) {
                       return Chip(
                         label: Text(cat),
-                        backgroundColor:
-                            Theme.of(context).colorScheme.surfaceVariant,
+                        backgroundColor: Theme.of(context)
+                            .colorScheme
+                            .surfaceContainerHighest,
                       );
                     }).toList(),
                   ),

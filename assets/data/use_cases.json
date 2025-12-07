@@ -1,117 +1,361 @@
 [
     {
-        "id": "uc_01",
+        "id": "code_refactor_pro",
         "title": {
-            "en": "Summarize Academic Papers",
-            "ar": "تلخيص الأوراق الأكاديمية"
-        },
-        "target_audience": "student",
-        "tool_id": "gemini",
-        "problem_statement": {
-            "en": "Long, complex PDF research papers are hard to digest quickly.",
-            "ar": "الأوراق البحثية الطويلة والمعقدة بصيغة PDF يصعب استيعابها بسرعة."
-        },
-        "solution_steps": {
-            "en": [
-                "Upload PDF",
-                "Paste Prompt",
-                "Read Bullet Points"
-            ],
-            "ar": [
-                "رفع ملف PDF",
-                "لصق الأمر",
-                "قراءة النقاط الرئيسية"
-            ]
-        },
-        "prompt_text": {
-            "en": "Summarize this paper into 5 key findings. Explain the methodology used and the final conclusion in simple terms for a generic audience.",
-            "ar": "لخص هذه الورقة في 5 نتائج رئيسية. اشرح المنهجية المستخدمة والاستنتاج النهائي بعبارات بسيطة لجمهور عام."
-        },
-        "is_automation_workflow": false
-    },
-    {
-        "id": "uc_02",
-        "title": {
-            "en": "Create a Study Plan",
-            "ar": "إنشاء خطة دراسية"
-        },
-        "target_audience": "student",
-        "tool_id": "chatgpt",
-        "problem_statement": {
-            "en": "Overwhelmed by syllabus before finals.",
-            "ar": "الشعور بالإرهاق من المنهج قبل الامتحانات النهائية."
-        },
-        "solution_steps": {
-            "en": [
-                "Input topics & dates",
-                "Get calendar"
-            ],
-            "ar": [
-                "إدخال المواضيع والتواريخ",
-                "الحصول على التقويم"
-            ]
-        },
-        "prompt_text": {
-            "en": "I have 2 weeks to study for a Calculus exam covering Limits, Derivatives, and Integrals. Create a daily study schedule for me, including break days and review sessions.",
-            "ar": "لدي أسبوعان للدراسة لاختبار التفاضل والتكامل الذي يغطي النهايات والمشتقات والتكاملات. قم بإنشاء جدول دراسة يومي لي، بما في ذلك أيام الراحة وجلسات المراجعة."
-        },
-        "is_automation_workflow": false
-    },
-    {
-        "id": "uc_05",
-        "title": {
-            "en": "Write a Professional Cold Email",
-            "ar": "كتابة بريد إلكتروني احترافي بارد"
-        },
-        "target_audience": "business",
-        "tool_id": "chatgpt",
-        "problem_statement": {
-            "en": "Need to reach out to a potential client without sounding spammy.",
-            "ar": "الحاجة للتواصل مع عميل محتمل دون أن يبدو الأمر مزعجًا."
-        },
-        "solution_steps": {
-            "en": [
-                "Define offer",
-                "Generate email",
-                "Send"
-            ],
-            "ar": [
-                "تحديد العرض",
-                "توليد البريد الإلكتروني",
-                "إرسال"
-            ]
-        },
-        "prompt_text": {
-            "en": "Write a short, professional cold email to a marketing manager offering web design services. Focus on how a faster site increases conversion. Keep it under 150 words.",
-            "ar": "اكتب بريدًا إلكترونيًا باردًا قصيرًا واحترافيًا لمدير تسويق يعرض خدمات تصميم المواقع. ركز على كيف يزيد الموقع الأسرع من معدل التحويل. اجعل النص أقل من 150 كلمة."
-        },
-        "is_automation_workflow": false
-    },
-    {
-        "id": "uc_09",
-        "title": {
-            "en": "Explain Code Snippet",
-            "ar": "شرح مقطع برمجي"
+            "en": "Pro Code Refactoring",
+            "ar": "إعادة هيكلة الكود الاحترافية"
         },
         "target_audience": "developer",
         "tool_id": "chatgpt",
         "problem_statement": {
-            "en": "Inherited legacy code that isn't commented.",
-            "ar": "استلام كود قديم غير معلق عليه."
+            "en": "Code is messy, hard to maintain, and full of technical debt.",
+            "ar": "الكود فوضوي، صعب الصيانة، ومليء بالديون التقنية."
         },
         "solution_steps": {
             "en": [
-                "Highlight code",
-                "Ask 'Explain this'"
+                "Paste your code snippet.",
+                "The AI analyzes structure and complexity.",
+                "Receive a cleaner, optimized version with explanations."
             ],
             "ar": [
-                "تحديد الكود",
-                "طلب الشرح"
+                "نصق مقتطف الكود الخاص بك.",
+                "يقوم الذكاء الاصطناعي بتحليل الهيكل والتعقيد.",
+                "احصل على نسخة أنظف ومحسنة مع الشروحات."
             ]
         },
         "prompt_text": {
-            "en": "Explain what this Python function does line-by-line. Identify any potential edge cases it might miss.",
-            "ar": "اشرح ما تفعله وظيفة Python هذه سطرًا بسطر. حدد أي حالات حافة محتملة قد تفوتها."
+            "en": "Analyze the following [Language] code for code smells, readability, and performance issues. Suggest a refactored version that follows SOLID principles and explain the changes: \n\n[Insert Code Here]",
+            "ar": "قم بتحليل كود [اللغة] التالي بحثًا عن مشاكل في الهيكلة، القراءة، والأداء. اقترح نسخة محسنة تتبع مبادئ SOLID واشرح التغييرات:\n\n[أدخل الكود هنا]"
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "bug_detective",
+        "title": {
+            "en": "The Bug Detective",
+            "ar": "محقق الأخطاء البرمجية"
+        },
+        "target_audience": "developer",
+        "tool_id": "claude",
+        "problem_statement": {
+            "en": "Struggling to find the root cause of a complex bug.",
+            "ar": "تكافح للعثور على السبب الجذري لخطأ برمجي معقد."
+        },
+        "solution_steps": {
+            "en": [
+                "Describe the bug and the context.",
+                "Provide the error log or stack trace.",
+                "Get a step-by-step debugging plan and potential fixes."
+            ],
+            "ar": [
+                "صف الخطأ والسياق.",
+                "قدم سجل الخطأ أو تتبع المكدس.",
+                "احصل على خطة تتبع للأخطاء خطوة بخطوة وإصلاحات محتملة."
+            ]
+        },
+        "prompt_text": {
+            "en": "I am encountering a [Error Name] in my [Tech Stack] application. Here is the stack trace/error message: [Insert Log]. The code causing this seems to be: [Insert Code]. Act as a senior engineer and help me diagnose the root cause and provide a solution.",
+            "ar": "أواجه خطأ [اسم الخطأ] في تطبيقي المبني بـ [التقنية المستخدمة]. هذا هو سجل الخطأ: [أدخل السجل]. يبدو أن الكود المسبب هو: [أدخل الكود]. تصرف كمهندس خبير وساعدني في تشخيص السبب الجذري وتقديم حل."
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "unit_test_gen",
+        "title": {
+            "en": "Unit Test Generator",
+            "ar": "مولد اختبارات الوحدات"
+        },
+        "target_audience": "developer",
+        "tool_id": "copilot",
+        "problem_statement": {
+            "en": "Writing comprehensive unit tests is time-consuming.",
+            "ar": "كتابة اختبارات وحدات شاملة تستغرق وقتاً طويلاً."
+        },
+        "solution_steps": {
+            "en": [
+                "Provide the function or class to test.",
+                "Specify the testing framework (e.g., Jest, JUnit).",
+                "Get a complete test suite covering edge cases."
+            ],
+            "ar": [
+                "قدم الدالة أو الكلاس المراد اختباره.",
+                "حدد إطار العمل للاختبار (مثل Jest, JUnit).",
+                "احصل على مجموعة اختبارات كاملة تغطي الحالات النادرة."
+            ]
+        },
+        "prompt_text": {
+            "en": "Write comprehensive unit tests for the following [Language] function using [Framework]. Include test cases for normal inputs, edge cases, and invalid inputs:\n\n[Insert Function]",
+            "ar": "اكتب اختبارات وحدات شاملة للدالة التالية المكتوبة بـ [اللغة] باستخدام [Framework]. ضمن حالات اختبار للمدخلات الطبيعية، الحالات الحدية، والمدخلات غير الصالحة:\n\n[أدخل الدالة]"
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "content_calendar_wiz",
+        "title": {
+            "en": "Content Calendar Wizard",
+            "ar": "ساحر تقويم المحتوى"
+        },
+        "target_audience": "creative",
+        "tool_id": "chatgpt",
+        "problem_statement": {
+            "en": "Need a month of engaging content ideas fast.",
+            "ar": "بحاجة لأفكار محتوى جذابة لمدة شهر بسرعة."
+        },
+        "solution_steps": {
+            "en": [
+                "Define your niche and target audience.",
+                "Specify platforms (e.g., LinkedIn, Twitter).",
+                "Receive a 4-week calendar with topics and hooks."
+            ],
+            "ar": [
+                "حدد تخصصك والجمهور المستهدف.",
+                "حدد المنصات (مثل LinkedIn, Twitter).",
+                "احصل على تقويم لمدة 4 أسابيع مع المواضيع والجمل الافتتاحية."
+            ]
+        },
+        "prompt_text": {
+            "en": "Act as a social media strategist. Create a 4-week content calendar for a [Role/Business] targeting [Audience] on [Platform]. Focus on [Themes]. For each post, provide a catchy headline and a brief outline.",
+            "ar": "تصرف كاستراتيجي وسائل تواصل اجتماعي. أنشئ تقويم محتوى لمدة 4 أسابيع لـ [الدور/العمل] يستهدف [الجمهور] على [المنصة]. ركز على [المواضيع]. لكل منشور، قدم عنواناً جذاباً ومخططاً موجزاً."
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "cold_email_pro",
+        "title": {
+            "en": "Cold Email Architect",
+            "ar": "مهندس البريد البارد"
+        },
+        "target_audience": "business",
+        "tool_id": "jasper",
+        "problem_statement": {
+            "en": "Low response rates on cold outreach emails.",
+            "ar": "معدلات استجابة منخفضة على رسائل البريد الإلكتروني الباردة."
+        },
+        "solution_steps": {
+            "en": [
+                "Describe your product/service and the prospect.",
+                "Define the desired action (call, demo).",
+                "Get 3 variations of high-converting emails."
+            ],
+            "ar": [
+                "صف منتجك/خدمتك والعميل المحتمل.",
+                "حدد الإجراء المطلوب (مكالمة، عرض تجريبي).",
+                "احصل على 3 تنويعات من رسائل البريد الإلكتروني عالية التحويل."
+            ]
+        },
+        "prompt_text": {
+            "en": "Write 3 variations of a cold email pitching [Product] to [Target Persona]. The goal is to book a 15-minute demo. Use frameworks like AIDA or PAS. Keep it under 150 words and make the subject line intriguing.",
+            "ar": "اكتب 3 تنويعات لرسالة بريد باردة تسوق [المنتج] لـ [الشخصية المستهدفة]. الهدف هو حجز عرض تجريبي لمدة 15 دقيقة. استخدم أطر عمل مثل AIDA أو PAS. اجعلها أقل من 150 كلمة واجعل سطر الموضوع مثيرًا للفضول."
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "meeting_summarizer",
+        "title": {
+            "en": "Meeting Summarizer Pro",
+            "ar": "ملخص الاجتماعات الاحترافي"
+        },
+        "target_audience": "business",
+        "tool_id": "otter",
+        "problem_statement": {
+            "en": "Turning unstructured meeting notes into clear action items.",
+            "ar": "تحويل ملاحظات الاجتماع غير المنظمة إلى بنود عمل واضحة."
+        },
+        "solution_steps": {
+            "en": [
+                "Paste the raw transcript or messy notes.",
+                "Ask for a structured summary.",
+                "Get key decisions and assigned tasks."
+            ],
+            "ar": [
+                "لصق النص الأصلي أو الملاحظات الفوضوية.",
+                "اطلب ملخصاً منظماً.",
+                "احصل على القرارات الرئيسية والمهام المسندة."
+            ]
+        },
+        "prompt_text": {
+            "en": "Summarize the following meeting transcript into a concise executive summary. Then, list all 'Action Items' with assignees and deadlines, and 'Key Decisions' made. \n\n[Insert Transcript]",
+            "ar": "لخص نص الاجتماع التالي إلى ملخص تنفيذي موجز. ثم، ادرج جميع 'بنود العمل' مع المسؤولين والمواعيد النهائية، و 'القرارات الرئيسية' المتخذة.\n\n[أدخل النص]"
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "n8n_workflow_gen",
+        "title": {
+            "en": "n8n Workflow Architect",
+            "ar": "مهندس سير العمل n8n"
+        },
+        "target_audience": "automation",
+        "tool_id": "n8n",
+        "problem_statement": {
+            "en": "Need to design a complex automation workflow logic.",
+            "ar": "بحاجة لتصميم منطق سير عمل أتمتة معقد."
+        },
+        "solution_steps": {
+            "en": [
+                "Describe the triggers and desired actions.",
+                "Specify the apps involved.",
+                "Get a logical breakdown and node configuration."
+            ],
+            "ar": [
+                "صف المشغلات والإجراءات المطلوبة.",
+                "حدد التطبيقات المعنية.",
+                "احصل على تفصيل منطقي وتكوين العقد."
+            ]
+        },
+        "prompt_text": {
+            "en": "Design an n8n workflow that triggers when a new row is added to Google Sheets, uses OpenAI to summarize the content, and then posts the summary to a Slack channel. Describe the nodes required and the JSON structure for the HTTP request if needed.",
+            "ar": "صمم سير عمل n8n يبدأ عندما يتم إضافة صف جديد في Google Sheets، يستخدم OpenAI لتلخيص المحتوى، ثم ينشر الملخص في قناة Slack. صف العقد المطلوبة وهيكل JSON لطلب HTTP إذا لزم الأمر."
+        },
+        "is_automation_workflow": true
+    },
+    {
+        "id": "research_paper_assistant",
+        "title": {
+            "en": "Academic Research Assistant",
+            "ar": "مساعد البحث الأكاديمي"
+        },
+        "target_audience": "student",
+        "tool_id": "perplexity",
+        "problem_statement": {
+            "en": "Difficulty finding credible sources and structuring a paper.",
+            "ar": "صعوبة في العثور على مصادر موثوقة وهيكلة الورقة البحثية."
+        },
+        "solution_steps": {
+            "en": [
+                "State your research topic.",
+                "Ask for an outline and key sources.",
+                "Get a structure with cited real-world references."
+            ],
+            "ar": [
+                "اذكر موضوع بحثك.",
+                "اطلب مخططاً ومصادر رئيسية.",
+                "احصل على هيكل مع مراجع حقيقية موثقة."
+            ]
+        },
+        "prompt_text": {
+            "en": "I am writing a research paper on [Topic]. Provide a detailed outline for the paper. Then, find 5 peer-reviewed academic sources published in the last 5 years that support the key arguments. Summarize each source briefly.",
+            "ar": "أقوم بكتابة ورقة بحثية عن [الموضوع]. قدم مخططاً مفصلاً للورقة. ثم، ابحث عن 5 مصادر أكاديمية مراجعة من قبل الأقران نُشرت في السنوات الخمس الماضية تدعم الحجج الرئيسية. لخص كل مصدر بإيجاز."
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "study_plan_creator",
+        "title": {
+            "en": "Personalized Study Planner",
+            "ar": "مخطط الدراسة الشخصي"
+        },
+        "target_audience": "student",
+        "tool_id": "chatgpt",
+        "problem_statement": {
+            "en": "Overwhelmed by exam preparation material.",
+            "ar": "الشعور بالإرهاق من مواد التحضير للامتحانات."
+        },
+        "solution_steps": {
+            "en": [
+                "List your subjects and exam date.",
+                "State your available study hours.",
+                "Receive a tailored day-by-day schedule."
+            ],
+            "ar": [
+                "اكتب قائمة بموادك وتاريخ الامتحان.",
+                "اذكر ساعات الدراسة المتاحة لديك.",
+                "احصل على جدول زمني مخصص يوماً بيوم."
+            ]
+        },
+        "prompt_text": {
+            "en": "Create a study plan for my [Subject] exam which is in [Number] days. I have [Hours] hours available per day. Break down the topics [List Topics] into manageable sessions with breaks (Pomodoro technique). Include time for revision and practice tests.",
+            "ar": "أنشئ خطة دراسة لامتحان [المادة] الذي سيكون بعد [عدد] أيام. لدي [عدد] ساعات متاحة يومياً. قسم المواضيع [قائمة المواضيع] إلى جلسات يمكن إدارتها مع فترات راحة (تقنية بومودورو). ضمن وقتاً للمراجعة والاختبارات التجريبية."
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "creative_story_plot",
+        "title": {
+            "en": "Novel Plot Architect",
+            "ar": "مهندس حبكة الرواية"
+        },
+        "target_audience": "creative",
+        "tool_id": "claude",
+        "problem_statement": {
+            "en": "Stuck on plot holes or lack of inspiration.",
+            "ar": "عالق في ثغرات الحبكة أو نقص الإلهام."
+        },
+        "solution_steps": {
+            "en": [
+                "Share your genre and core idea.",
+                "Ask for plot twists or character arcs.",
+                "Get a cohesive narrative structure."
+            ],
+            "ar": [
+                "شارك نوع الرواية والفكرة الأساسية.",
+                "اطلب تحولات في الحبكة أو أقواس الشخصيات.",
+                "احصل على هيكل سردي متماسك."
+            ]
+        },
+        "prompt_text": {
+            "en": "I am writing a [Genre] novel about [Premise]. Help me brainstorm a 3-act structure. Suggest 3 unexpected plot twists for the midpoint and a compelling climax. Also, define the protagonist's internal conflict.",
+            "ar": "أكتب رواية [النوع] عن [الفكرة]. ساعدني في عصف ذهني لهيكل من 3 فصول. اقترح 3 تحولات غير متوقعة في الحبكة لنقطة المنتصف وذروة مقنعة. أيضاً، حدد الصراع الداخلي للبطل."
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "midjourney_photo_realism",
+        "title": {
+            "en": "Photorealism Prompt Gen",
+            "ar": "مولد أوامر الواقعية الصور"
+        },
+        "target_audience": "creative",
+        "tool_id": "midjourney",
+        "problem_statement": {
+            "en": "Getting AI images to look like real photography is hard.",
+            "ar": "جعل صور الذكاء الاصطناعي تبدو كصور فوتوغرافية حقيقية صعب."
+        },
+        "solution_steps": {
+            "en": [
+                "Describe the scene and subject.",
+                "Specify camera settings (lens, lighting).",
+                "Get a professional Midjourney prompt."
+            ],
+            "ar": [
+                "صف المشهد والموضوع.",
+                "حدد إعدادات الكاميرا (العدسة، الإضاءة).",
+                "احصل على أمر Midjourney احترافي."
+            ]
+        },
+        "prompt_text": {
+            "en": "Write a Midjourney prompt for a photorealistic portrait of an elderly man in a busy Tokyo street at night. Use parameters for 8k resolution, cinematic lighting, 35mm lens, f/1.8 aperture, and detailed skin texture. --ar 16:9 --v 6.0",
+            "ar": "اكتب أمر Midjourney لصورة بورتريه واقعية لرجل مسن في شارع مزدحم في طوكيو ليلاً. استخدم معلمات لدقة 8k، إضاءة سينمائية، عدسة 35 مم، فتحة f/1.8، وملمس جلد مفصل. --ar 16:9 --v 6.0"
+        },
+        "is_automation_workflow": false
+    },
+    {
+        "id": "logo_design_concept",
+        "title": {
+            "en": "Logo Design Concept Generator",
+            "ar": "مولد مفاهيم تصميم الشعار"
+        },
+        "target_audience": "creative",
+        "tool_id": "midjourney",
+        "problem_statement": {
+            "en": "Need fresh, modern logo concepts quickly.",
+            "ar": "بحاجة لمفاهيم شعار حديثة وجديدة بسرعة."
+        },
+        "solution_steps": {
+            "en": [
+                "Describe the brand and industry.",
+                "Specify the style (minimalist, bold, vintage).",
+                "Get prompts for vector-style logo variations."
+            ],
+            "ar": [
+                "صف العلامة التجارية والصناعة.",
+                "حدد النمط (بسيط، جريء، عتيق).",
+                "احصل على أوامر لتنويعات شعار بنمط المتجهات."
+            ]
+        },
+        "prompt_text": {
+            "en": "Create a Midjourney prompt for a minimalist vector logo for a sustainable coffee brand named 'GreenBean'. Focus on organic shapes, earth tones (green and brown), and negative space. White background. --no shading --v 6.0",
+            "ar": "أنشئ أمر Midjourney لشعار متجهات بسيط لعلامة تجارية للقهوة المستدامة تسمى 'GreenBean'. ركز على الأشكال العضوية، ألوان الأرض (الأخضر والبني)، والمساحة السلبية. خلفية بيضاء. --no shading --v 6.0"
         },
         "is_automation_workflow": false
     }
