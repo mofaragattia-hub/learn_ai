@@ -5,8 +5,11 @@ import 'package:learn_ai/l10n/app_localizations.dart';
 import 'app_theme.dart';
 import 'presentation/navigation/app_router.dart';
 import 'logic/providers.dart';
+import 'package:learn_ai/logic/ad_manager.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await AdManager.instance.initialize();
   runApp(const ProviderScope(child: LevelUpApp()));
 }
 
