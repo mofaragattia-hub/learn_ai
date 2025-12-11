@@ -45,40 +45,64 @@ class AdManager {
   }
 
   // --- Banner Ads ---
+  // Managed instance (optional, for simple use cases)
   BannerAd? _bannerAd;
   bool _isBannerAdLoaded = false;
 
-  void loadBannerAd(
-      {required Function(Ad) onAdLoaded,
-      required Function(Ad, LoadAdError) onAdFailedToLoad}) {
-    _bannerAd = BannerAd(
-      adUnitId: bannerAdUnitId,
+  // Factory method to create a new BannerAd
+  BannerAd createBannerAd({
+    required Function(Ad) onAdLoaded,
+    required Function(Ad, LoadAdError) onAdFailedToLoad,
+  }) {
+    return BannerAd(
+      adUnitId: bannerAdUnitId, // Uses the existing getter
       request: const AdRequest(),
       size: AdSize.banner,
       listener: BannerAdListener(
-        onAdLoaded: (ad) {
-          _isBannerAdLoaded = true;
-          onAdLoaded(ad);
-        },
+        onAdLoaded: onAdLoaded,
         onAdFailedToLoad: (ad, error) {
-          _isBannerAdLoaded = false;
           ad.dispose();
           onAdFailedToLoad(ad, error);
         },
       ),
     );
+  }
+
+  // Legacy/Singleton support
+  void loadBannerAd({
+    required Function(Ad) onAdLoaded,
+    required Function(Ad, LoadAdError) onAdFailedToLoad,
+  }) {
+    _bannerAd?.dispose(); // Dispose previous if any
+    _bannerAd = createBannerAd(
+      onAdLoaded: (ad) {
+        _isBannerAdLoaded = true;
+        onAdLoaded(ad);
+      },
+      onAdFailedToLoad: (ad, error) {
+        _isBannerAdLoaded = false;
+        // ad is already disposed in createBannerAd listener
+        onAdFailedToLoad(ad, error);
+      },
+    );
     _bannerAd!.load();
   }
 
-  Widget getBannerAdWidget() {
-    if (_isBannerAdLoaded && _bannerAd != null) {
+  // Helper to build the widget from an ad instance
+  Widget getAdWidget(BannerAd? ad, {bool isLoaded = true}) {
+    if (isLoaded && ad != null) {
       return SizedBox(
-        width: _bannerAd!.size.width.toDouble(),
-        height: _bannerAd!.size.height.toDouble(),
-        child: AdWidget(ad: _bannerAd!),
+        width: ad.size.width.toDouble(),
+        height: ad.size.height.toDouble(),
+        child: AdWidget(ad: ad),
       );
     }
     return const SizedBox.shrink();
+  }
+
+  // Legacy getter using the singleton instance
+  Widget getBannerAdWidget() {
+    return getAdWidget(_bannerAd, isLoaded: _isBannerAdLoaded);
   }
 
   void disposeBannerAd() {
